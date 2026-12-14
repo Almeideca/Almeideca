@@ -35,7 +35,7 @@ Comecei no suporte ao cliente e hoje desenvolvo o sistema. Por isso conheço o l
 
 | Projeto | O que é | Tecnologias | Status |
 |---|---|---|---|
-| **NotaCerta** | API que valida o XML de NF-e (chave de acesso, CNPJ, CFOP, CST, ICMS e totais) e explica os erros em português claro | Java, Spring Boot, JUnit, Docker | Em construção |
+| **[NotaCerta](https://github.com/Almeideca/notacerta)** | API que valida o XML de NF-e (chave de acesso, CNPJ, CFOP, CST, ICMS, IPI e totais) e explica os erros em português claro | Java, Spring Boot, JUnit, Docker | Versão 1 |
 | **Portfólio** | Site pessoal com o minigame Caça-Bugs | HTML, CSS, JavaScript | Em breve |
 
 ## Formação
