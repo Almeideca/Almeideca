@@ -40,6 +40,7 @@ Comecei no suporte ao cliente e hoje desenvolvo o sistema. Por isso conheço o l
 |---|---|---|---|
 | **[NotaCerta](https://github.com/Almeideca/notacerta)** | API que valida o XML de NF-e (chave de acesso, CNPJ, CFOP, CST, ICMS, IPI e totais) e explica os erros em português claro | Java, Spring Boot, JUnit, Docker | Versão 1 |
 | **[Extrato Inteligente](https://github.com/Almeideca/extrato-inteligente)** | Lê o extrato do banco (OFX ou CSV), categoriza os gastos e mostra gráficos, tudo no navegador: o extrato não sai do computador. [Usar agora](https://almeideca.github.io/extrato-inteligente/) | React, TypeScript, Vite, Vitest | Versão 1 |
+| **[Consulta CNPJ](https://github.com/Almeideca/consulta-cnpj)** | Ficha completa de uma empresa a partir do CNPJ (situação, atividades, endereço e sócios), com dados prontos para cadastro e suporte ao novo CNPJ com letras. [Usar agora](https://almeideca.github.io/consulta-cnpj/) | React, TypeScript, API REST, Vitest | Versão 1 |
 | **[Portfólio](https://almeideca.github.io)** | Site pessoal com o minigame Caça-Bugs e uma demonstração do NotaCerta rodando no navegador | HTML, CSS, JavaScript | Publicado |
 
 ## Formação
