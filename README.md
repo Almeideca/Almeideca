@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://almeideca.github.io"><img src="https://img.shields.io/badge/Portfólio-ffd23f?style=for-the-badge&logoColor=1b1b3a" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/gustavo-almeida-421711200"><img src="https://img.shields.io/badge/LinkedIn-2b44ff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gustavoalmeidalou71@gmail.com"><img src="https://img.shields.io/badge/E--mail-ff5b45?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
@@ -36,7 +37,7 @@ Comecei no suporte ao cliente e hoje desenvolvo o sistema. Por isso conheço o l
 | Projeto | O que é | Tecnologias | Status |
 |---|---|---|---|
 | **[NotaCerta](https://github.com/Almeideca/notacerta)** | API que valida o XML de NF-e (chave de acesso, CNPJ, CFOP, CST, ICMS, IPI e totais) e explica os erros em português claro | Java, Spring Boot, JUnit, Docker | Versão 1 |
-| **Portfólio** | Site pessoal com o minigame Caça-Bugs | HTML, CSS, JavaScript | Em breve |
+| **[Portfólio](https://almeideca.github.io)** | Site pessoal com o minigame Caça-Bugs e uma demonstração do NotaCerta rodando no navegador | HTML, CSS, JavaScript | Publicado |
 
 ## Formação
 
