@@ -29,6 +29,8 @@ Comecei no suporte ao cliente e hoje desenvolvo o sistema. Por isso conheço o l
   <img src="https://img.shields.io/badge/Firebird-ffd23f?style=flat-square&logo=firebird&logoColor=1b1b3a" alt="Firebird">
   <img src="https://img.shields.io/badge/AWS-2b44ff?style=flat-square&logoColor=white" alt="AWS">
   <img src="https://img.shields.io/badge/IA_generativa-2b44ff?style=flat-square&logo=claude&logoColor=white" alt="IA generativa">
+  <img src="https://img.shields.io/badge/React-2b44ff?style=flat-square&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-2b44ff?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Git-2b44ff?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
@@ -37,6 +39,7 @@ Comecei no suporte ao cliente e hoje desenvolvo o sistema. Por isso conheço o l
 | Projeto | O que é | Tecnologias | Status |
 |---|---|---|---|
 | **[NotaCerta](https://github.com/Almeideca/notacerta)** | API que valida o XML de NF-e (chave de acesso, CNPJ, CFOP, CST, ICMS, IPI e totais) e explica os erros em português claro | Java, Spring Boot, JUnit, Docker | Versão 1 |
+| **[Extrato Inteligente](https://github.com/Almeideca/extrato-inteligente)** | Lê o extrato do banco (OFX ou CSV), categoriza os gastos e mostra gráficos, tudo no navegador: o extrato não sai do computador. [Usar agora](https://almeideca.github.io/extrato-inteligente/) | React, TypeScript, Vite, Vitest | Versão 1 |
 | **[Portfólio](https://almeideca.github.io)** | Site pessoal com o minigame Caça-Bugs e uma demonstração do NotaCerta rodando no navegador | HTML, CSS, JavaScript | Publicado |
 
 ## Formação
