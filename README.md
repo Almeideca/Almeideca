@@ -1,38 +1,45 @@
-# Olá! Sou o Gustavo! 👋
+<p align="center">
+  <img src="banner.svg" alt="Gustavo Lourenço, desenvolvedor. Um robô pega as tecnologias que caem: Java, SQL, Delphi, IA e AWS." width="100%">
+</p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/gustavo-almeida-421711200"><img src="https://img.shields.io/badge/LinkedIn-2b44ff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:gustavoalmeidalou71@gmail.com"><img src="https://img.shields.io/badge/E--mail-ff5b45?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
 ## Sobre mim
 
-**Transformando lógica em soluções eficientes! 🚀**
+Sou desenvolvedor de software em uma empresa de **ERP** e estudante de **Análise e Desenvolvimento de Sistemas** na Fatec São Paulo.
 
-Sou Desenvolvedor de Software e graduando em Análise e Desenvolvimento de Sistemas (ADS). Com base técnica em TI (ETEC) e certificação Six Sigma White Belt, meu foco é construir aplicações completas — desde a estruturação do banco de dados até a interface do usuário — para resolver problemas reais e otimizar operações do dia a dia.
+Comecei no suporte ao cliente e hoje desenvolvo o sistema. Por isso conheço o lado de quem usa: regras fiscais, relatórios e processos de empresa. Gosto de entender o negócio antes de escrever a primeira linha de código.
 
----
+- Crio novas telas e corrijo bugs em um sistema ERP
+- Escrevo consultas e relatórios em SQL para análise de dados
+- Aplico regras de negócio, CRM e noções fiscais no dia a dia
+- Uso IA generativa e engenharia de prompt para acelerar o trabalho
 
-## Habilidades & Tecnologias
+## Tecnologias
 
-* **Stack Principal:** Delphi 11 Alexandria, Python, SQL (Firebird)
-* **Inteligência Artificial:** Aplicação de IAs Generativas (Claude, etc.) e Engenharia de Prompt para otimização de código e fluxos de trabalho
-* **Foco:** Desenvolvimento Desktop, Modelagem de Banco de Dados, Automação e Regras de Negócio
-* **Certificação:** Six Sigma White Belt
+<p>
+  <img src="https://img.shields.io/badge/Delphi_11-ff5b45?style=flat-square&logo=delphi&logoColor=white" alt="Delphi 11">
+  <img src="https://img.shields.io/badge/Java-ff5b45?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-ff5b45?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-ffd23f?style=flat-square&logoColor=1b1b3a" alt="SQL">
+  <img src="https://img.shields.io/badge/Firebird-ffd23f?style=flat-square&logo=firebird&logoColor=1b1b3a" alt="Firebird">
+  <img src="https://img.shields.io/badge/AWS-2b44ff?style=flat-square&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/IA_generativa-2b44ff?style=flat-square&logo=claude&logoColor=white" alt="IA generativa">
+  <img src="https://img.shields.io/badge/Git-2b44ff?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
 
----
+## O que estou construindo
 
-## O que estou construindo 🌱
+| Projeto | O que é | Tecnologias | Status |
+|---|---|---|---|
+| **NotaCerta** | API que valida o XML de NF-e (chave de acesso, CNPJ, CFOP, CST, ICMS e totais) e explica os erros em português claro | Java, Spring Boot, JUnit, Docker | Em construção |
+| **Portfólio** | Site pessoal com o minigame Caça-Bugs | HTML, CSS, JavaScript | Em breve |
 
-Atualmente, dedico meu tempo à criação de ferramentas práticas, incluindo:
-* **Sistemas de Gestão:** Aplicações para controle de clientes, pedidos e rotinas comerciais.
-* **Projetos Financeiros:** Softwares de simulação para cálculo de retornos e projeção de metas de investimentos.
+## Formação
 
----
-
-## Conecte-se comigo
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-almeida-421711200)
-
----
-
-## O que você vai encontrar aqui?
-
-Neste perfil, compartilho meus projetos focados em engenharia de software, automação e integração com ferramentas de Inteligência Artificial. Fique à vontade para explorar meus repositórios e acompanhar minha jornada de desenvolvimento!
+- **Análise e Desenvolvimento de Sistemas**, Fatec São Paulo (cursando)
+- **Técnico em Informática para Internet**, Etec Parque da Juventude (2018–2020)
+- Cursos: IA Generativa (MIT Professional Education), Modelagem de Banco de Dados (Alura), Java e AWS (DIO), Six Sigma White Belt
